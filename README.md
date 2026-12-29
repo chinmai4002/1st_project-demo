@@ -1,2 +1,3 @@
 # 1st_project-demo
-this is my first git repository
+This is my first git repository.
+Author-chinmai gaikwad
